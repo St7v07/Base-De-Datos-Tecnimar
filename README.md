@@ -5,7 +5,7 @@ Modelo Entidad-Relación (MER) y estructura física en SQLite para el sistema de
 ## Diagrama Entidad-Relación (1:N)
 ![Diagrama MER Taller Tecnimar](Base%20De%20Datos%20Tecnimar.drawio.png)
 
-![Diagrama SQL Designer](diagrama_sqldesigner.png)
+![Diagrama SQL Designer](Tecnimar.png)
 
 ## Estructura y Roles
 - **Tablas:** `usuarios`, `articulos`, `ordenes`, `repuestos` (cardinalidad estricta Uno a Muchos `1:N`).
